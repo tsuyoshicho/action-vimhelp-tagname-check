@@ -1,4 +1,4 @@
-FROM thinca/vim:latest@sha256:36b4a7fb3bd735e7e653559369447858f9195682e682d2841f8fe3de95f619ab
+FROM thinca/vim:latest@sha256:51e85b10a34004521569b919dfc367be2347b7e7539598d21fd7289d397b8431
 
 COPY entrypoint.sh /entrypoint.sh
 
